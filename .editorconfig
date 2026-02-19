@@ -1,4 +1,29 @@
+# EditorConfig helps developers define and maintain consistent 
+# coding styles between different editors and IDEs.
+
 root = true
 
 [*]
+# Use UTF-8 encoding for all files
 charset = utf-8
+# Use Unix-style line endings (LF) - standard for cross-platform dev
+end_of_line = lf
+# Always insert a final newline to keep Git happy
+insert_final_newline = true
+# Remove any accidental trailing whitespace
+trim_trailing_whitespace = true
+
+[*.gd]
+# GDScript standard: Use Tabs for indentation
+indent_style = tab
+indent_size = 4
+
+[*.{tscn,tres}]
+# Godot scene and resource files also use tabs
+indent_style = tab
+indent_size = 4
+
+[*.md]
+# Markdown files usually use spaces for better preview compatibility
+indent_style = space
+indent_size = 4
