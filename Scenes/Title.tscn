@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://bf5kc87r2rxae"]
+
+[ext_resource type="Script" uid="uid://bl1stf822tsdc" path="res://Scripts/Title.gd" id="1_rnkk4"]
+[ext_resource type="PackedScene" uid="uid://djtfk7logxm0x" path="res://Actors/Background.tscn" id="2_phf2g"]
+
+[node name="Control" type="Control" unique_id=558823169]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rnkk4")
+
+[node name="Background" parent="." unique_id=430881215 instance=ExtResource("2_phf2g")]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=121000890]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -239.5
+offset_top = -315.0
+offset_right = 239.5
+offset_bottom = 77.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 40
+alignment = 1
+
+[node name="Title" type="Label" parent="VBoxContainer" unique_id=1323014806]
+layout_mode = 2
+theme_override_constants/shadow_offset_x = 8
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 50
+text = "Good Dot"
+horizontal_alignment = 1
+
+[node name="Controls" type="Label" parent="VBoxContainer" unique_id=589788018]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9019608, 0.9019608, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 35
+text = "Controls
+WASD: Character movement
+Space: Shoot out bullet"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1345655379]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -166.75
+offset_top = -165.0
+offset_right = 166.75
+offset_bottom = -115.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 30
+text = "Start Game"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

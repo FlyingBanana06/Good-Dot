@@ -1,0 +1,23 @@
+# Godot 4 specific ignores
+.godot/                         # Local editor settings and metadata cache
+.tmp/                           # Temporary files
+export_presets.cfg              # Export configurations (ignore to hide sensitive data)
+
+# Project specific ignores
+Tutorials/                      # Ignore practice and tutorial files
+
+# System and editor files
+.DS_Store                       # macOS system files
+Thumbs.db                       # Windows thumbnail cache
+*.editor_path                   # Editor path cache files
+
+# Build/Export outputs
+*.exe                           # Windows executables
+*.x86_64                        # Linux executables
+*.app                           # macOS apps
+*.zip                           # Compressed project files
+*.apk                           # Android builds
+*.ipa                           # iOS builds
+
+# Note: Keep .import and .uid files as they are essential for 
+# resource tracking and import settings in Godot 4.

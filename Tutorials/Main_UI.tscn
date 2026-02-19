@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://dsi2r73cm1xaq"]
+
+[ext_resource type="Script" uid="uid://dra3378stg1m0" path="res://Scripts/UI.gd" id="1_wv6cf"]
+
+[sub_resource type="GDScript" id="GDScript_2g5kf"]
+script/source = "extends Label
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[node name="Control" type="Control" unique_id=881150775]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 2.0
+offset_right = 1.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wv6cf")
+
+[node name="Button" type="Button" parent="." unique_id=1816805397]
+layout_mode = 0
+offset_left = 414.0
+offset_top = 231.0
+offset_right = 707.0
+offset_bottom = 343.0
+theme_override_colors/font_color = Color(0.27450982, 0.50980395, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "Bluh Bluh Bluh"
+
+[node name="Label" type="Label" parent="." unique_id=1047790550]
+layout_mode = 0
+offset_left = 417.0
+offset_top = 360.0
+offset_right = 707.0
+offset_bottom = 434.0
+theme_override_font_sizes/font_size = 20
+text = "Waiting for input..."
+horizontal_alignment = 1
+script = SubResource("GDScript_2g5kf")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

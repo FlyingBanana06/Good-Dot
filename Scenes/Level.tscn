@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://dpxx145jwcnfm"]
+
+[ext_resource type="PackedScene" uid="uid://7f6cqihi54b1" path="res://Actors/Player.tscn" id="1_0ba56"]
+[ext_resource type="Script" uid="uid://dtylo446msr41" path="res://Scripts/Level.gd" id="1_fuudy"]
+[ext_resource type="Texture2D" uid="uid://6o4xeilccgwt" path="res://Sprites/grass field.jpg" id="2_fuudy"]
+[ext_resource type="PackedScene" uid="uid://bguo0diqm7nq3" path="res://Actors/Target.tscn" id="2_vsvp5"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_0ba56"]
+a = Vector2(577.5, 9)
+b = Vector2(-575.5, 0)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_vsvp5"]
+a = Vector2(613, 405)
+b = Vector2(610, -230)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_8rbpu"]
+a = Vector2(549, 321)
+b = Vector2(555, -317)
+
+[node name="Level" type="Node2D" unique_id=259980182]
+script = ExtResource("1_fuudy")
+
+[node name="GrassField" type="Sprite2D" parent="." unique_id=1185898825]
+position = Vector2(577.5, 322.5)
+scale = Vector2(1.151, 0.665)
+texture = ExtResource("2_fuudy")
+
+[node name="Player" parent="." unique_id=2043005547 instance=ExtResource("1_0ba56")]
+position = Vector2(774, 49)
+
+[node name="Boundary" type="Node2D" parent="." unique_id=690655453]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Boundary" unique_id=818912878]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Boundary/StaticBody2D" unique_id=2022667891]
+position = Vector2(585, -9)
+shape = SubResource("SegmentShape2D_0ba56")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="Boundary" unique_id=1706513914]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Boundary/StaticBody2D2" unique_id=396174507]
+position = Vector2(142, 238)
+shape = SubResource("SegmentShape2D_vsvp5")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="Boundary" unique_id=49439161]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Boundary/StaticBody2D3" unique_id=934154344]
+position = Vector2(605, 318)
+shape = SubResource("SegmentShape2D_8rbpu")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="Boundary" unique_id=356335713]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Boundary/StaticBody2D4" unique_id=1093603887]
+position = Vector2(576, 636)
+shape = SubResource("SegmentShape2D_0ba56")
+
+[node name="Target" parent="." unique_id=1985736348 instance=ExtResource("2_vsvp5")]
+position = Vector2(-168, -79)
+scale = Vector2(0.7, 0.7)
+
+[node name="Label" type="Label" parent="." unique_id=534214627]
+offset_left = 520.0
+offset_top = 547.0
+offset_right = 643.0
+offset_bottom = 589.0
+theme_override_font_sizes/font_size = 30
+text = "Shoot!"
+horizontal_alignment = 1

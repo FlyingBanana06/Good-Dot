@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://v1fb5qmlfwiw"]
+
+[ext_resource type="Script" uid="uid://oq4t3kq2btli" path="res://Scripts/End.gd" id="1_swopg"]
+[ext_resource type="PackedScene" uid="uid://djtfk7logxm0x" path="res://Actors/Background.tscn" id="2_67ibq"]
+
+[node name="Control" type="Control" unique_id=1475337109]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_swopg")
+
+[node name="Background" parent="." unique_id=430881215 instance=ExtResource("2_67ibq")]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1223468096]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.5
+offset_top = 71.0
+offset_right = 150.5
+offset_bottom = 240.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="ReturnButton" type="Button" parent="VBoxContainer" unique_id=880635740]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Return to title"
+
+[node name="QuitButton" type="Button" parent="VBoxContainer" unique_id=601669126]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Quit game"
+
+[node name="Label" type="Label" parent="." unique_id=430169163]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.5
+offset_top = -188.5
+offset_right = 150.5
+offset_bottom = -75.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 4
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 40
+text = "Congratulation!
+You won!!"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="VBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]

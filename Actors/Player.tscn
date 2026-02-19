@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://7f6cqihi54b1"]
+
+[ext_resource type="Script" uid="uid://b0xqmdg7hx145" path="res://Scripts/Player.gd" id="1_3r0td"]
+[ext_resource type="PackedScene" uid="uid://4olva54ebcy5" path="res://Actors/Bullet.tscn" id="2_1jtgk"]
+[ext_resource type="Texture2D" uid="uid://bg6sofgh8u1dv" path="res://Sprites/icon.svg" id="2_xrpev"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hi0vh"]
+size = Vector2(130.75862, 155.03448)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=2043005547]
+position = Vector2(433, 104)
+script = ExtResource("1_3r0td")
+bullet_scene = ExtResource("2_1jtgk")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=712982551]
+position = Vector2(157, 137)
+scale = Vector2(1.8125, 1.8125)
+texture = ExtResource("2_xrpev")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=589046079]
+position = Vector2(157.5, 161.49998)
+scale = Vector2(1.8125, 1.8125)
+shape = SubResource("RectangleShape2D_hi0vh")
+
+[node name="Label" type="Label" parent="." unique_id=635283380]
+offset_left = 30.0
+offset_top = 261.0
+offset_right = 280.0
+offset_bottom = 348.0
+theme_override_font_sizes/font_size = 24
+text = "Stupid Robot"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="BulletSpawn" type="Marker2D" parent="." unique_id=916050046]
+position = Vector2(-63, 131)
+
+[node name="Timer" type="Timer" parent="." unique_id=877646977]
+wait_time = 3.0
+one_shot = true

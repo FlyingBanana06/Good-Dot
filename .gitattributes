@@ -1,0 +1,15 @@
+# Treat Godot scenes and resources as text to allow diffing
+*.tscn text
+*.tres text
+*.gd text
+*.godot text
+
+# Standardize line endings to LF (Linux style) to prevent cross-platform conflicts
+* text eol=lf
+
+# Keep binary files as binary
+*.png binary
+*.jpg binary
+*.svg binary
+*.wav binary
+*.ogg binary

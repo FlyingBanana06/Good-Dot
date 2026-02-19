@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://djtfk7logxm0x"]
+
+[ext_resource type="Texture2D" uid="uid://6o4xeilccgwt" path="res://Sprites/grass field.jpg" id="1_34ynv"]
+[ext_resource type="Texture2D" uid="uid://c7f5ce3or2nut" path="res://Sprites/explosion.png" id="2_7m2hc"]
+[ext_resource type="Texture2D" uid="uid://phcxhy2spvdj" path="res://Sprites/shotgun.png" id="3_nf2aw"]
+
+[node name="Background" type="Node2D" unique_id=430881215]
+
+[node name="GrassField" type="Sprite2D" parent="." unique_id=1528957166]
+self_modulate = Color(1, 1, 1, 0.8627451)
+position = Vector2(577.5, 322.5)
+scale = Vector2(1.1513672, 0.66503906)
+texture = ExtResource("1_34ynv")
+
+[node name="Explosion1" type="Sprite2D" parent="." unique_id=581867428]
+position = Vector2(169.66504, 117.81543)
+scale = Vector2(0.3190509, 0.24731544)
+texture = ExtResource("2_7m2hc")
+
+[node name="Shotgun" type="Sprite2D" parent="." unique_id=937724144]
+position = Vector2(963, 432.00003)
+rotation = 0.7853982
+scale = Vector2(1.5119272, 1.1719853)
+texture = ExtResource("3_nf2aw")
+flip_h = true
+
+[node name="Explosion2" type="Sprite2D" parent="." unique_id=1927005000]
+position = Vector2(281, 422.99997)
+scale = Vector2(0.17722003, 0.18063042)
+texture = ExtResource("2_7m2hc")
